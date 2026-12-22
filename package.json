@@ -1,0 +1,46 @@
+{
+  "name": "soundbase-plugin-shure-chargers",
+  "version": "0.1.0",
+  "description": "SoundBase plugin: Shure networked battery chargers.",
+  "author": {
+    "name": "Matt Bell",
+    "email": "matt@mbsound.org"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mbsound/soundbase-plugin-shure-chargers.git"
+  },
+  "homepage": "https://github.com/mbsound/soundbase-plugin-shure-chargers#readme",
+  "bugs": {
+    "url": "https://github.com/mbsound/soundbase-plugin-shure-chargers/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "test": "node --test __tests__/*.test.js",
+    "doctor": "node scripts/doctor.mjs",
+    "manifest": "node scripts/validate-manifest.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "rename": "node scripts/rename.mjs",
+    "bump": "node scripts/bump-version.mjs",
+    "pack:release": "node scripts/pack-release.mjs",
+    "charger": "node scripts/charger.mjs",
+    "build:manifest": "node scripts/build-manifest.mjs"
+  },
+  "dependencies": {
+    "@soundbase/plugin-contract": "^0.15.0",
+    "@soundbase/plugin-shell": "^0.15.0"
+  },
+  "soundbase": {
+    "template": {
+      "name": "soundbase-plugin-template",
+      "version": "1.0.25"
+    },
+    "generatedFrom": "0cfcc56201cf96cf161853a6d50bb90dde91bd0e"
+  }
+}
